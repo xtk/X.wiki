@@ -4,7 +4,7 @@
         * subdirectory for sub scripts **(done - subdir called 'scripts')**
         * ignore _test etc. **(done - ignore test directory)**
         * find good name
-        * compile should ignore *.deps
+        * compile should ignore *.deps **(done - list which contains patters to be ignored, can use that instead of getting rid of test)**
         * make a wiki page
     * update script and integrate with new build system
     * write sample app with xtk-build
