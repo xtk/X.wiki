@@ -6,6 +6,7 @@
         * find good name
         * make a wiki page
     * update script and integrate with new build system
+    * write sample app with xtk-build
 * Core
     * get rid of get* -> simple, short code
     * use goog.isDefined etc., isPrototypeOf..
