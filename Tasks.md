@@ -1,8 +1,8 @@
 * Build System
     * ignore goog.export in XTK while compiling application - in xtk-build do not ignore
     * finish up new python build architecture
-        * subdirectory for sub scripts (done - subdir called 'scripts')
-        * ignore _test etc. (done - ignore test directory)
+        * subdirectory for sub scripts **(done - subdir called 'scripts')**
+        * ignore _test etc. **(done - ignore test directory)**
         * find good name
         * compile should ignore *.deps
         * make a wiki page
