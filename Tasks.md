@@ -14,11 +14,12 @@
     * fix all warnings after Build System merge **(Daniel, once Nicolas merged)**
     * read about event/observers
 * Objects
-    * move X.color to Core/ **(Daniel, once Nicolas merged)**
-    * introduce X.points, where also colors are stored for each coordinate **(Daniel, once Nicolas merged)**
-         * during rendering: object color propagates down to point color **(Daniel, once Nicolas merged)**
+    * move X.color to Core/ **(done)**
+    * introduce X.points, where also colors are stored for each coordinate **(done)**
+         * during rendering: object color propagates down to point color **(done)**
 * Visualization
-    * ordered points for objects? realtionships between points? -> triangle/strip rendering
+    * ordered points for objects **(ordering done)**
+        * realtionships between points? -> triangle/strip rendering
     * shader refactoring: shader sources in class, only have one class with vertex and fragment shader together
         * dynamic attributes interfacing to the renderer
 
