@@ -9,9 +9,9 @@
     * update script and integrate with new build system
     * write sample app with xtk-build
 * Core 
-    * get rid of get* -> simple, short code **(Daniel, once Nicolas merged)**
-    * use goog.isDefined etc., isPrototypeOf.. **(Daniel, once Nicolas merged)**
-    * fix all warnings after Build System merge **(Daniel, once Nicolas merged)**
+    * get rid of get* -> simple, short code **(Daniel)**
+    * use goog.isDefined etc., isPrototypeOf.. **(Daniel, did so on all new classes)**
+    * fix all warnings after Build System merge **(Daniel)**
     * read about event/observers
 * Objects
     * move X.color to Core/ **(done)**
@@ -19,7 +19,7 @@
          * during rendering: object color propagates down to point color **(done)**
 * Visualization
     * ordered points for objects **(ordering done)**
-        * realtionships between points? -> triangle/strip rendering
+        * realtionships between points? -> triangle/strip rendering **(done, it is possible to load a .stl file with triangle rendering by dragndrop using the webgl-testing2 branch)**
     * shader refactoring: shader sources in class, only have one class with vertex and fragment shader together
         * dynamic attributes interfacing to the renderer
 
