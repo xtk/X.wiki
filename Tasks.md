@@ -22,6 +22,10 @@
         * realtionships between points? -> triangle/strip rendering **(done, it is possible to load a .stl file with triangle rendering by dragndrop using the webgl-testing2 branch)**
     * shader refactoring: shader sources in class, only have one class with vertex and fragment shader together
         * dynamic attributes interfacing to the renderer
+* Testings
+    * being able to test all the potential use cases:
+        * xtk without compilation
+        * xtk compiled
 * Add licence and copyright everywhere
 * Clean up code - documentation, compilation, warnings, etc.
 
