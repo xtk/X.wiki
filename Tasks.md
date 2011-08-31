@@ -13,6 +13,7 @@
     * use goog.isDefined etc., isPrototypeOf.. **(Daniel, did so on all new classes)**
     * fix all warnings after Build System merge **(Daniel)**
     * read about event/observers
+    * opacity/transparency
 * Objects
     * move X.color to Core/ **(done)**
     * introduce X.points, where also colors are stored for each coordinate **(done)**
