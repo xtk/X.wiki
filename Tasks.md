@@ -9,7 +9,7 @@
     * update script and integrate with new build system **(merge in progress)**
     * write sample app with xtk-build (**done**)
 * Core 
-    * get rid of get* -> simple, short code **(Daniel)**
+    * get rid of get* -> simple, short code **(done)**
     * use goog.isDefined etc., isPrototypeOf.. **(Daniel, did so on all new classes)**
     * fix all warnings after Build System merge **(Daniel)**
     * read about event/observers
