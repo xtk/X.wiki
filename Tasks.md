@@ -27,7 +27,7 @@
     * being able to test all the potential use cases:
         * xtk without compilation
         * xtk compiled
-* Interactor
+* Interactor **(in progress, need to sit down and check it out together)**
     * convenience methods on camera
     * interactor which maps mousewheel, mousemove etc. to the camera methods
     * renderer hookup with interactor
