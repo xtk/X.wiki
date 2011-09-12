@@ -12,8 +12,8 @@
     * get rid of get* -> simple, short code **(done)**
     * use goog.isDefined etc., isPrototypeOf.. **(Daniel, did so on all new classes)**
     * fix all warnings after Build System merge **(Daniel)**
-    * read about event/observers
-    * opacity/transparency
+    * read about event/observers **(done, in branch eventfactory)**
+    * opacity/transparency **using alpha channel of colors? did not work at first shot..**
 * Objects
     * move X.color to Core/ **(done)**
     * introduce X.points, where also colors are stored for each coordinate **(done)**
