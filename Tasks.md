@@ -34,8 +34,8 @@
 * Add licence and copyright everywhere
 * Clean up code - documentation, compilation, warnings, etc.
 
-FUTURE TASKS
-* have convenience classes like X.square, X.circle, X.ellipse, X.rectangle (using inheritance from X.object) to define geometric shapes f.e. X.circle with radius and center... etc.
-* add lightning? only scene lightning?
-* transparency is important..
+*FUTURE TASKS
+    * have convenience classes like X.square, X.circle, X.ellipse, X.rectangle (using inheritance from X.object) to define geometric shapes f.e. X.circle with radius and center... etc.
+    * add lightning? only scene lightning?
+    * transparency is important..
 
