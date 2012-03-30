@@ -1,7 +1,4 @@
-
 The [[X:DevelopersHeadsUp|bleeding edge version]] of XTK is monitored using a dashboard system showing status, errors and warnings during building and testing. Several machines are set up to build the X toolkit on regular basis, f.e. once every hour or at night.
-
-[[File:Xtkdashboard.png|200px|left|link=http://cdash.goXTK.com]]
 
 The underlying dashboard software is [http://cdash.org CDash] and is running at http://cdash.goXTK.com. 
 
