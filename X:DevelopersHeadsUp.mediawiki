@@ -1,4 +1,4 @@
-
+__NOTOC__
 The following steps show how to actively contribute to the X Toolkit (XTK). A good place to check for potential contributions is the [[X:Future|Future Development page]].
 
 Also, best would be to sent an email to [mailto:dev@goXTK.com dev@goXTK.com] and tell us about your plans or send us your questions. We would also like to add you to this mailing list to better coordinate the overall development.
