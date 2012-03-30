@@ -1,0 +1,20 @@
+The X Toolkit supports the listed control modes to interact with [[X:Renderer|renderers]]. They are enabled by default but can be disabled on request (see [[X:Renderer]]).
+
+== Mouse Interaction ==
+'''LEFT CLICK + MOVE''': Rotate the scene<br>
+'''SHIFT + LEFT CLICK''' or '''MIDDLE CLICK''': Pan the scene<br>
+'''MOUSE WHEEL UP''': Zoom In, fast<br>
+'''MOUSE WHEEL DOWN''': Zoom Out, fast<br>
+'''RIGHT CLICK + MOVE UP''': Zoom In, fine<br>
+'''RIGHT CLICK + MOVE DOWN''': Zoom Out, fine<br>
+
+== Keyboard Interaction ==
+'''ARROW KEYS''': Rotate the scene<br>
+'''SHIFT + ARROW KEYS''': Pan the scene<br>
+'''ALT + UP''': Zoom In, fast<br>
+'''ALT + DOWN''': Zoom Out, fast<br>
+'''ALT + LEFT''': Zoom In, fine<br>
+'''ALT + RIGHT''': Zoom Out, fine<br>
+'''r''': Reset the view to default based on bounding box of all visible objects or a manual configured camera position<br>
+
+When multiple [[X:Renderer|renderers]] exist in the document, the one ''under the mouse'' listens to the keyboard interaction.
