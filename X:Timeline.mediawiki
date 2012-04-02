@@ -12,6 +12,9 @@ It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] fo
 * Label Map support to overlay a loaded volume
 * Freesurfer curvature file support - visualization in connection with a color map
 
+== Release 3b: 03/31/12 ==
+''Release 3b'' was a patch release to fix a bug on Windows systems which did not show X.textures correctly. The bug was discovered by Mark Zhang.
+
 == Release 3a: 03/20/12 ==
 ''Release 3a'' was a patch release to fix a bug which could provoke an end-less loop when interacting during the loading stage. The bug was discovered by the XTK developers and the patch release was cut on the 20th of March 2012.
 
