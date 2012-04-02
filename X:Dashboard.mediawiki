@@ -4,6 +4,24 @@ The underlying dashboard software is [http://cdash.org CDash] and is running at 
 
 An easy and also very appreciated way of contributing to XTK's development is to set up experimental or nightly builds. These builds communicate with the [http://cdash.goXTK.com|XTK dashboard].
 
+== Overview ==
+XTK uses a python script asbuild system manager:
+  $ cd ~/gitroot/XTK/X/utils
+  $ ~/gitroot/XTK/X/utils (master@0e79-)$>python build.py -h
+    usage: build.py [-h] [-v] [-b] [-s] [-d] [-j] [-t] [-e] [-n] [-c]
+    This the XTK build tool
+    optional arguments:
+      -h, --help          show this help message and exit
+      -v, --verbose       More verbose.
+      -b, --build         Compile the XTK source code.
+      -s, --style         Check the style of the target projects.
+      -d, --deps          Generate goog dependencies of the target projects.
+      -j, --jsdoc         Generate documentation of the target projects.
+      -t, --test          Run all tests in Chrome and Firefox.
+      -e, --experimental  Experimental build. Reports to cdash.xtk.org
+      -n, --nightly       Nightly build. Reports to cdash.xtk.org
+      -c, --continuous    Continuous build. Reports to cdash.xtk.org
+
 == Setting Up Experimental Builds ==
 ''Experimental'' builds are required to test the code before pushing/merging it back to the master branch. The modified code has to pass all the tests.
 
