@@ -5,7 +5,38 @@ The underlying dashboard software is [http://cdash.org CDash] and is running at 
 An easy and also very appreciated way of contributing to XTK's development is to set up experimental or nightly builds. These builds communicate with the [http://cdash.goXTK.com|XTK dashboard].
 
 == Setting Up Experimental Builds ==
-... soon ...
+''Experimental'' builds are required to test the code before pushing/merging it back to the master branch. The modified code has to pass all the tests.
+
+To run it manually:
+  $ cd ~/gitroot/XTK/X/utils
+  $ python build.py -b -t -e
+
+The script doesn't pull any code, just runs the same command and submit the results to CDash as ''Experimental''.
+With the script:
+  $ cd ~/gitroot/XTK/X/utils
+  $ ./scripts/pull-build-experimental.sh
 
 == Setting Up Nightly Builds ==
-... soon ...
+''Nightly'' builds are required to test the code from the master branch every night. The code has to pass all the tests (AGAIN).
+
+To run it manually:
+  $ cd ~/gitroot/XTK/X/utils
+  $ python build.py -b -t -n
+
+
+The script pulls code from master, runs the command (python build.py -b -t -n) and submits the results to CDash as ''Nightly''.
+With the script:
+  $ cd ~/gitroot/XTK/X/utils
+  $ ./scripts/pull-build-nightly.sh
+
+== Setting Up Continuous Builds ==
+''Continuous'' builds are required to track down when a test started to fail. (which commit broke the test and has to be fixed) The code has to pass all the tests (AGAIN AGAIN ;)).
+
+To run it manually:
+  $ cd ~/gitroot/XTK/X/utils
+  $ python build.py -b -t -c
+
+The script pulls code from master if the hash from the last github commit is different from the local git hash, runs the command (python build.py -b -t -c) and submits the results to CDash as ''Nightly''.
+With the script:
+  $ cd ~/gitroot/XTK/X/utils
+  $ ./scripts/pull-build-continuous.sh
