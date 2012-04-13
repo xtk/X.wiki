@@ -15,11 +15,13 @@ XTK supports '''a variety of scientific file formats out-of-the-box'''. We belie
 * '''.TRK''' - The default TrackVis file format for fiber tracks.
 
 == Color Table/Look-Up Table Files ==
-* '''.*''' - The file extension of color tables does not matter as long as they are in this format:
+* '''.TXT/.*''' - The file extension of color tables does not matter as long as they are in this format:
 <pre>
+# comment
 0 background 0 0 0 0
 1 tissue 128 174 128 255
 2 bone 241 214 145 255
+...
 </pre>
 
 == 2D Texture Files ==
