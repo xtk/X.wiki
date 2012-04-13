@@ -1,5 +1,5 @@
 __NOTOC__
-XTK supports '''a variety of scientific file formats out-of-the-box'''. We believe that the best way to render your files is without any necessary conversions.
+XTK supports '''a variety of scientific file formats out-of-the-box'''. We think that the best way to render your files is without any necessary conversions. Just drop'em on a webserver and they are ready to render.
 
 == Surface Models/Mesh Files ==
 * '''.STL''' - Standard Tessellation (ascii only)
