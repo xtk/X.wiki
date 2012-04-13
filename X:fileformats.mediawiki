@@ -1,0 +1,27 @@
+XTK supports '''a variety of scientific file formats out-of-the-box'''. We believe that the best way to render your files is without any necessary conversions.
+
+== Surface Models/Mesh Files ==
+* '''.STL''' - Standard Tessellation (ascii only)
+* '''.VTK''' - The Visualization Toolkit polydata (ascii only)
+* '''.FSM''' - Freesurfer meshes (which usually don't have an extension but we use it for identification)
+
+== DICOM/Volume Files ==
+* '''.NRRD''' - Single file DICOM (compressed/uncompressed auto-detection)
+* '''.MGH''' - Single file DICOM (uncompressed) '''* ultra-fast *'''
+* '''.MGZ''' - Single file DICOM (compressed) '''* ultra-fast *'''
+
+== Tractography Files ==
+* '''.TRK''' - The default TrackVis file format for fiber tracks.
+
+== Color Table/Look-Up Table Files ==
+* '''.*''' - The file extension of color tables does not matter as long as they are in this format:
+<pre>
+0 background 0 0 0 0
+1 tissue 128 174 128 255
+2 bone 241 214 145 255
+</pre>
+
+== 2D Texture Files ==
+* '''.PNG'''
+* '''.JPG/.JPEG'''
+* '''... everything your browser supports'''
