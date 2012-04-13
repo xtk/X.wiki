@@ -14,6 +14,9 @@ XTK supports '''a variety of scientific file formats out-of-the-box'''. We belie
 == Tractography Files ==
 * '''.TRK''' - The default TrackVis file format for fiber tracks.
 
+== Scalar Overlay Files ==
+* '''.CRV''' - Freesurfer Curvature measurements
+
 == Color Table/Look-Up Table Files ==
 * '''.TXT/.*''' - The file extension of color tables does not matter as long as they are in this format:
 <pre>
