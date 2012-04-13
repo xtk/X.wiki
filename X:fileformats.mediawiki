@@ -1,3 +1,4 @@
+__NOTOC__
 XTK supports '''a variety of scientific file formats out-of-the-box'''. We believe that the best way to render your files is without any necessary conversions.
 
 == Surface Models/Mesh Files ==
