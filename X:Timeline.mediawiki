@@ -3,14 +3,28 @@ This page shows the past and future milestones of the XTK project. A milestone i
 
 It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] for experiments but official releases should be the way-to-go for productive use.
 
+== Release 5: 05/12/12 ==
+''Release 5'' is planned for the 12th of May 2012.
+==== Features ====
+* speed-ups (f.e. in the ordering loop), especially in connection with volume rendering
+* copy constructors for all X.objects and derived classes to support JSON encapsulation
+* smaller fixes, more testing
+* maybe:
+** 2D renderer (orthographic camera)
+** NIfTI (.nii/.nii.gz) file reading
+
 == Release 4: 04/12/12 ==
-''Release 4'' is planned for the 12th of April 2012.
+''Release 4'' was cut on the 12th of April 2012.
 ==== Features ====
 * add Scalar to each Vertex
 ** can be used for thresholding etc.
-* Color Map support (mapping scalar values to colors) using 3D Slicer's or Freesurfer's bundled color maps
+** linear gradient color mapping for each scalar
 * Label Map support to overlay a loaded volume
-* Freesurfer curvature file support - visualization in connection with a color map
+** Color Map support (mapping scalar values to colors) using 3D Slicer's or Freesurfer's bundled color maps
+* Freesurfer curvature file support
+** .crv file reading
+** mapping to scalar infrastructure
+* .MGH/.MGZ single Dicom format reading
 
 == Release 3b: 03/31/12 ==
 ''Release 3b'' was a patch release to fix a bug on Windows systems which did not show X.textures correctly. The bug was discovered by Mark Zhang.
