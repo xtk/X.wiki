@@ -16,6 +16,7 @@ It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] fo
 ** Window/Level adjustments for X.volumes
 ** Fix orientation for all X.volume parsers (taking the scan direction into account)
 ** Add option to not listen to X.RenderEvents and then switch all Animations to RequestAnimationFrame
+** speed-up parsing (f.e. replace if by switch etc.)
 
 == Release 4: 04/12/12 ==
 ''Release 4'' was cut on the 12th of April 2012.
