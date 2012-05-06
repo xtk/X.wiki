@@ -12,6 +12,10 @@ It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] fo
 * maybe:
 ** 2D renderer (orthographic camera)
 ** NIfTI (.nii/.nii.gz) file reading
+** 16 bit texture support (right now everything gets compressed to 8 bit)
+** Window/Level adjustments for X.volumes
+** Fix orientation for all X.volume parsers (taking the scan direction into account)
+** Add option to not listen to X.RenderEvents and then switch all Animations to RequestAnimationFrame
 
 == Release 4: 04/12/12 ==
 ''Release 4'' was cut on the 12th of April 2012.
