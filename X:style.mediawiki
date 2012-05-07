@@ -1,4 +1,4 @@
-__NO_TOC__
+__NOTOC__
 ''XTK coding style draft''
 
 == Class Design ==
