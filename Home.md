@@ -4,7 +4,7 @@
 * [[X:Fileformats]] | * [[X:Dashboard]]
 * [[X:Interaction]] | * [[X:Future]]
 * [[X:Timeline]] | * [[X:Renderer]]
- | 
+ | * [[X:Style]]
 
                         
 
