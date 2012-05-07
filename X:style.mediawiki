@@ -21,3 +21,8 @@
 
 == Local variables ==
 * always start with a underscore (_)
+
+== Loops ==
+* decrementing while loop is faster than for
+* Fast Duff's Device is the fastest but takes more lines of code
+
