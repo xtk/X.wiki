@@ -1,5 +1,6 @@
-XTK coding style draft
+''XTK coding style draft''
 
+== Class Design ==
 * if possible, always inherit from X.base - this enables the event system
 * each class has a className attribute (for duck typing and down casting) 
 <pre>
@@ -9,6 +10,7 @@ XTK coding style draft
    */
   this['className'] = 'renderer';
 </pre>
+* export symbols (only methods/functions) to avoid optimization by the compiler but only as little as required since it blows up the library size
 
 == Class variables / Properties ==
 * Only public or protected properties
