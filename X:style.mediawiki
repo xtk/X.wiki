@@ -1,0 +1,21 @@
+XTK coding style draft
+
+* if possible, always inherit from X.base - this enables the event system
+* each class has a className attribute (for duck typing and down casting) 
+<pre>
+  /**
+   * @inheritDoc
+   * @const
+   */
+  this['className'] = 'renderer';
+</pre>
+
+== Class variables / Properties ==
+* Only public or protected properties
+* Public properties replace simple getters like this (which avoids optimization by the compiler):
+ this['container'] = _container;
+* Protected properties (will be renamed during optimization)
+ this.objects = new X.array();
+
+== Local variables ==
+* always start with a underscore (_)
