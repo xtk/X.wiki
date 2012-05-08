@@ -1,6 +1,15 @@
 __NOTOC__
 ''XTK coding style draft''
 
+== Naming Convention ==
+* use camelCase for variables and functions
+<pre>
+  var topLevelObjectsLength = 0;
+</pre>
+<pre>
+  X.renderer.prototype.resetViewAndRender = function() {..}
+</pre>
+
 == Class Design ==
 * if possible, always inherit from X.base - this enables the event system
 * each class has a className attribute (for duck typing and down casting) 
@@ -13,7 +22,7 @@ __NOTOC__
 </pre>
 * export symbols (only methods/functions) to avoid optimization by the compiler but only as little as required since it blows up the library size
 
-== Class variables / Properties ==
+== Class variables / Properties / Getters-Replacement ==
 * Only public or protected properties
 * Public properties replace simple getters like this (which avoids optimization by the compiler):
  this['container'] = _container;
@@ -21,7 +30,7 @@ __NOTOC__
  this.objects = new X.array();
 
 == Local variables ==
-* always start with a underscore (_)
+* best if they start with an underscore (_)
 
 == Loops ==
 * decrementing while loop is faster than for
