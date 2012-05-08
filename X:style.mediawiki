@@ -11,6 +11,7 @@ __NOTOC__
 </pre>
 
 == Class Design ==
+* class names are lowercase (with events as an exception which are upper-camelcase)
 * if possible, always inherit from X.base - this enables the event system
 * each class has a className attribute (for duck typing and down casting) 
 <pre>
