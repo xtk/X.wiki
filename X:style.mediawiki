@@ -40,7 +40,7 @@ X.base.prototype.__defineGetter__('className', function() {
   
 });
 </pre>
- 
+
 * Protected properties (will be renamed during optimization)
  this._objects = new X.array();
 
