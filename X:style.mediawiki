@@ -19,21 +19,34 @@ __NOTOC__
    * @inheritDoc
    * @const
    */
-  this['className'] = 'renderer';
+  this._className = 'renderer';
 </pre>
 * export symbols (only methods/functions) to avoid optimization by the compiler but only as little as required since it blows up the library size
 
 == Class variables / Properties / Getters-Replacement ==
-* Only public or protected properties
-* Public properties replace simple getters like this (which avoids optimization by the compiler):
- this['container'] = _container;
+* All properties start with an underscore _
+* Only protected properties
+* To make properties public, use a getter/setter mechanism and remove the underscore '_'
+<pre>
+/**
+ * Get the className of this object.
+ * 
+ * @return {string} The className of this object.
+ * @public
+ */
+X.base.prototype.__defineGetter__('className', function() {
+
+  return this._className;
+  
+});
+</pre>
+ 
 * Protected properties (will be renamed during optimization)
- this.objects = new X.array();
+ this._objects = new X.array();
 
 == Local variables ==
-* best if they start with an underscore (_)
+* however you like
 
 == Loops ==
 * decrementing while loop is faster than for
 * Fast Duff's Device is the fastest but takes more lines of code
-
