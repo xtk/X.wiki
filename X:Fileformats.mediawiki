@@ -8,6 +8,7 @@ XTK supports '''a variety of scientific file formats out-of-the-box'''. We think
 
 == DICOM/Volume Files ==
 * '''.NRRD''' - Single file DICOM (compressed/uncompressed auto-detection)
+* '''.NII''' - Single file DICOM in NIfTI1 format (uncompressed) '''* pretty-fast *'''
 * '''.MGH''' - Single file DICOM (uncompressed) '''* ultra-fast *'''
 * '''.MGZ''' - Single file DICOM (compressed)
 
