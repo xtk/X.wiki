@@ -35,10 +35,11 @@ For some help with GIT, check this: http://book.git-scm.com/
 
   var run = function() {
     
-    var r = new X.renderer('r');
+    var r = new X.renderer3D();
+    r.container = 'r';
     r.init();
     
-    var cube = new X.cube([0,0,0],10,10,10);
+    var cube = new X.cube();
     
     r.add(cube);
 
@@ -77,10 +78,11 @@ For some help with GIT, check this: http://book.git-scm.com/
 <script type="text/javascript">
   var run = function() {
     
-    var r = new X.renderer('r');
+    var r = new X.renderer3D();
+    r.container = 'r';
     r.init();
     
-    var cube = new X.cube([0,0,0],10,10,10);
+    var cube = new X.cube();
     
     r.add(cube);
 
