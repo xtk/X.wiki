@@ -3,13 +3,16 @@ This page shows the past and future milestones of the XTK project. A milestone i
 
 It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] for experiments but official releases should be the way-to-go for productive use.
 
-== Release 6: 6/12/12 ==
-''Release 6'' is planned for the 12th of June 2012.
+== Release 8: 8/24/12 or 8/31/12 ==
+''Release 8'' is planned for the 24th or latest the 31st of August 2012.
 ==== Features ====
-* a bunch!
+* loading performance increased
+* rendering performance increased
+* more file formats
+* a bunch of features!!!
 
-== Release 5: n/A ==
-''Release 5'' was postponed.
+== Release 5,6,7: n/A ==
+''Release 5,6,7'' were postponed.
 ==== Features ====
 * speed-ups (f.e. in the ordering loop), especially in connection with volume rendering
 * copy constructors for all X.objects and derived classes to support JSON encapsulation
