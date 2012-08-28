@@ -13,7 +13,7 @@ For some help with GIT, check this: http://book.git-scm.com/
 == Running XTK during development ==
 * Re-build the ''xtk-deps.js'' file in your XTK source tree after introducing new files/classes.
  cd utils/
- ./build.py -d
+ ./deps.py
 
 
 * The following .html page is a small example showing how to run the sources directly without compilation. Therefore, we include the ''base.js'' for Google Closure and the ''xtk-deps.js'' for XTK at the top of the code.
@@ -63,7 +63,9 @@ For some help with GIT, check this: http://book.git-scm.com/
 * After a development milestone has been reached, it makes sense to try the modified XTK source as a compiled ''xtk.js'' file. This checks f.e. for proper ''@jsdoc''-annotations and runs a couple of tests. The following commands use the Google Closure Compiler to create an experimental build and send the results to the [http://cdash.goXTK.com XTK dashboard].
 
  cd utils
- ./build.py -b -t -e
+ ./build.py
+ ./test.py -b
+ ./upload.py
 
 
 * If no errors and warnings appear you're good to go and test the example from above against the compiled and minified ''xtk.js'' file. Move the ''xtk.js'' file to the folder of the HTML code and modify the latter like this:
