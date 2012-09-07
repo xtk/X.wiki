@@ -5,56 +5,30 @@ The underlying dashboard software is [http://cdash.org CDash] and is running at 
 An easy and also very appreciated way of contributing to XTK's development is to set up experimental or nightly builds. These builds communicate with the [http://cdash.goXTK.com|XTK dashboard].
 
 == Overview ==
-XTK uses a python script asbuild system manager:
-  $ cd ~/gitroot/XTK/X/utils
-  $ ~/gitroot/XTK/X/utils (master@0e79-)$>python build.py -h
-    usage: build.py [-h] [-v] [-b] [-s] [-d] [-j] [-t] [-e] [-n] [-c]
-    This the XTK build tool
-    optional arguments:
-      -h, --help          show this help message and exit
-      -v, --verbose       More verbose.
-      -b, --build         Compile the XTK source code.
-      -s, --style         Check the style of the target projects.
-      -d, --deps          Generate goog dependencies of the target projects.
-      -j, --jsdoc         Generate documentation of the target projects.
-      -t, --test          Run all tests in Chrome and Firefox.
-      -e, --experimental  Experimental build. Reports to cdash.xtk.org
-      -n, --nightly       Nightly build. Reports to cdash.xtk.org
-      -c, --continuous    Continuous build. Reports to cdash.xtk.org
+XTK uses the XBUILD system.
+  # cd X/utils
 
-== Setting Up Experimental Builds ==
-''Experimental'' builds are required to test the code before pushing/merging it back to the master branch. The modified code has to pass all the tests.
+To generate dependencies (for development):
+  # ./deps.py
+To build:
+  # ./build.py 
+To test:
+  # ./test.py
+To submit the testing results:
+  # ./upload.py
 
-To run it manually:
-  $ cd ~/gitroot/XTK/X/utils
-  $ python build.py -b -t -e
+== Automatic Builds/Testing ==
+There are the scripts available for continuous integration. The best is to run them as cronjobs.
 
-The script doesn't pull any code, just runs the same command and submit the results to CDash as ''Experimental''.
-With the script:
-  $ cd ~/gitroot/XTK/X/utils
-  $ ./scripts/pull-build-experimental.sh
+'''Continuous''' should run every 10 minutes to build the latest master branch and submit to the Dashboard.
+  # X/utils/scripts/continuous.sh
 
-== Setting Up Nightly Builds ==
-''Nightly'' builds are required to test the code from the master branch every night. The code has to pass all the tests (AGAIN).
+'''Experimental''' should run on request by a developer.
+  # X/utils/scripts/experimental.sh
 
-To run it manually:
-  $ cd ~/gitroot/XTK/X/utils
-  $ python build.py -b -t -n
+'''Nightly''' should run once a night to build the latest master branch and submit to the Dashboard.
+  # X/utils/scripts/nightly.sh
 
+'''Nightly Dev Test''' should run once a night to run unit and visual tests of the latest master branch.
+  # X/utils/scripts/nightly-dev-test.sh
 
-The script pulls code from master, runs the command (python build.py -b -t -n) and submits the results to CDash as ''Nightly''.
-With the script:
-  $ cd ~/gitroot/XTK/X/utils
-  $ ./scripts/pull-build-nightly.sh
-
-== Setting Up Continuous Builds ==
-''Continuous'' builds are required to track down when a test started to fail. (which commit broke the test and has to be fixed) The code has to pass all the tests (AGAIN AGAIN ;)).
-
-To run it manually:
-  $ cd ~/gitroot/XTK/X/utils
-  $ python build.py -b -t -c
-
-The script pulls code from master if the hash from the last github commit is different from the local git hash, runs the command (python build.py -b -t -c) and submits the results to CDash as ''Nightly''.
-With the script:
-  $ cd ~/gitroot/XTK/X/utils
-  $ ./scripts/pull-build-continuous.sh
