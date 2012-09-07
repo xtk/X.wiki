@@ -3,16 +3,45 @@ This page shows the past and future milestones of the XTK project. A milestone i
 
 It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] for experiments but official releases should be the way-to-go for productive use.
 
-== Release 8: 8/24/12 or 8/31/12 ==
-''Release 8'' is planned for the 24th or latest the 31st of August 2012.
+== Release 9: 9/7/12 ==
+''Release 9'' was cut on the 7th of September 2012.
 ==== Features ====
-* loading performance increased
+* new API which prefers JavaScript properties over methods
+  Examples:
+  object.color = [1,0,0]; // before: object.setColor(1,0,0);
+  object.children.push(b); // before: object.children().push(b);
+  object.transform.rotateX(1); // before: object.transform().rotateX(1);
+  object.visible = true; // before: object.setVisible(true);
+  object.opacity = 0.5; // before: object.setOpacity(0.5);
+  // three new object types:
+  mesh = new X.mesh(); // before: mesh = new X.object();
+  mesh.file = 'test.vtk'; // before: mesh.load('test.vtk');
+  fibers = new X.fibers(); // before fibers = new X.object();
+  fibers.file = 'test.trk'; // before fibers.load('test.trk);
+  volume = new X.volume(); // before volume = new X.object();
+  ...
+* 2D Rendering based on HTML5 Canvas
+** displays volumes in different orientations
+** works on iOS, Android etc.
 * rendering performance increased
-* more file formats
-* a bunch of features!!!
+** especially for volume rendering through new ordering mechanism
+* copy constructors to clone an X.object
+  var new_object = new X.object(old_object);
+* file parsing **much faster** now through the use of TypedArrays
+** volume reslicing **much faster**
+* binary .STL support (auto detection between ASCII and binary)
+* Freesurfer Label file support
+* NIfTI support (.NII, .NII.GZ)
+* DICOM support (.DICOM, .DCM, no extension) for uncompressed data
+* Window/Level adjustment support
+* use requestAnimationFrame for smoother animations/interaction
+* new API documentation based on a custom doc tool (XDOC)
+* new build system which is cleaner and more robust (XBUILD)
+* fully tested on a nightly base (also visual tests), testing coverage > 85%
+* a lot of bug fixes..
 
-== Release 5,6,7: n/A ==
-''Release 5,6,7'' were postponed.
+== Release 5,6,7,8: n/A ==
+''Release 5,6,7,8'' were postponed.
 ==== Features ====
 * speed-ups (f.e. in the ordering loop), especially in connection with volume rendering
 * copy constructors for all X.objects and derived classes to support JSON encapsulation
