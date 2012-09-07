@@ -29,10 +29,10 @@ It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] fo
   var new_object = new X.object(old_object);
 * file parsing **much faster** now through the use of TypedArrays
 ** volume reslicing **much faster**
-* binary .STL support (auto detection between ASCII and binary)
-* Freesurfer Label file support
-* NIfTI support (.NII, .NII.GZ)
-* DICOM support (.DICOM, .DCM, no extension) for uncompressed data
+* '''binary .STL''' support (auto detection between ASCII and binary)
+* '''Freesurfer Label''' file support
+* '''NIfTI support''' (.NII, .NII.GZ)
+* '''DICOM support''' (.DICOM, .DCM, no extension) for uncompressed data
 * Window/Level adjustment support
 * use requestAnimationFrame for smoother animations/interaction
 * new API documentation based on a custom doc tool (XDOC)
