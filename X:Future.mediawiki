@@ -1,7 +1,6 @@
-
 This is a list of ''problems'' we'd like to solve or ''features'' we'd like to see in the X Toolkit. Please feel free to add your ideas..
 
-* better '''API documentation'''
+* <strike>better '''API documentation'''</strike>
 * more '''graphics/diagrams showing the XTK principles'''
 * <strike>the '''automatically generated object tree''' as a DOM element to toggle visibility, change opacity, show the caption and change colors of all X.objects.. the tree structure is already there - just frontend work</strike> (dat.gui clips in perfectly so this is up to the user)
 * '''local transforms''' instead of global transforms, meaning transforms which rotate objects around their own axis rather than the world axis
@@ -12,8 +11,8 @@ This is a list of ''problems'' we'd like to solve or ''features'' we'd like to s
 * support images in general (png stacks, mha, mhd, tiff 3d)
 * glyph support (list of centers + 1 shape = 1 object)
 * <strike>might be issues in the lighting</strike>
-* re-factoring of the '''build system''' which is not in the cleanest state right now
-* more and more '''testing'''!!!
+* <strike>re-factoring of the '''build system''' which is not in the cleanest state right now</strike>
+* <strike>more and more '''testing'''!!!</strike>
 * '''plugin mechanism''' to keep the core library slim (gui?)
 * a framework for '''3D widgets''' (f.e. plane widget with window/level support, box widget, orientation widget..). There was some work on the orientation widget (see https://github.com/xtk/X/tree/orientationBoxWidget)
 * a framework for '''2D widgets''' as div overlays on top of the renderer (like histogram etc.)
