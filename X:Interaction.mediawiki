@@ -1,7 +1,7 @@
 The X Toolkit supports the listed control modes to interact with [[X:Renderer|renderers]]. They are enabled by default but can be disabled on request (see [[X:Renderer]]).
 
 == Mouse Interaction ==
-'''LEFT CLICK + MOVE''': Rotate the scene<br>
+'''LEFT CLICK + MOVE''': Rotate the scene or Window/Level adjustment in 2D<br>
 '''SHIFT + LEFT CLICK''' or '''MIDDLE CLICK''': Pan the scene<br>
 '''MOUSE WHEEL UP''': Zoom In, fast<br>
 '''MOUSE WHEEL DOWN''': Zoom Out, fast<br>
