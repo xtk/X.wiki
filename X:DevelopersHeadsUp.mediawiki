@@ -30,7 +30,7 @@ For some help with GIT, check this: http://book.git-scm.com/
 
   // include all used X-classes here
   // this is only required when using the xtk-deps.js file
-  goog.require('X.renderer');
+  goog.require('X.renderer3D');
   goog.require('X.cube');
 
   var run = function() {
