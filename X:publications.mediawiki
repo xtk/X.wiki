@@ -1,0 +1,10 @@
+__NOTOC__
+This page shows a list of publications regarding XTK. 
+
+== Main Publications ==
+* Neuroimaging in the Browser using the X Toolkit. NeuroInformatics, September 2012. [[Abstract|http://www.neuroinformatics2012.org/abstracts/neuroimaging-in-the-browser-using-the-x-toolkit]] and [[Poster|http://f1000.com/posters/browse/summary/1092491]]
+* WebGL for Baby Brains: Neuroimaging in the Browser. WebGL Camp Orlando, March 2012. [[Video| http://www.youtube.com/watch?v=SQuH-xpdlbc]]
+
+== Related Project Publications (using XTK) ==
+* Slice:Drop. IEEE VisWeek, SciVis Poster Session, September 2012.
+* Mindboggle 2 interface: online visualization of extracted brain features with XTK. NeuroInformatics 2012, September 2012. [[Abstract|http://www.neuroinformatics2012.org/abstracts/mindboggle-2-interface-online-visualization-of-extracted-brain-features-with-xtk]] and [[Poster|http://f1000.com/posters/browse/summary/1092565]]
