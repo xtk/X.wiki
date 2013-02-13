@@ -6,8 +6,8 @@ Also, best would be to sent an email to <a href="mailto:dev@goXTK.com>dev@goXTK.
 For some help with GIT, check this: http://book.git-scm.com/
 
 == Get the code ==
-1. Fork XTK on Github to get the latest sources http://github.com/XTK/X
-
+1. Fork XTK on Github to get the latest sources 
+ http://github.com/XTK/X
 2. Clone it to your hard drive
  git clone git@github.com:<YOURUSERNAME>/X.git
 3. '''Update the git submodules'''
