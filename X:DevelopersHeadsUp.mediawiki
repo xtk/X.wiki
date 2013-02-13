@@ -6,9 +6,15 @@ Also, best would be to sent an email to <a href="mailto:dev@goXTK.com>dev@goXTK.
 For some help with GIT, check this: http://book.git-scm.com/
 
 == Get the code ==
-# Fork XTK on Github to get the latest sources http://github.com/XTK/X
-# Clone it to your hard drive
-# Create a branch named after the planned contribution, check it out and work on this branch
+1. Fork XTK on Github to get the latest sources http://github.com/XTK/X
+
+2. Clone it to your hard drive
+ git clone git@github.com:<YOURUSERNAME>/X.git
+3. '''Update the git submodules'''
+ cd X
+ git submodule init
+ git submodule update
+4. Create a branch named after the planned contribution, check it out and work on this branch
 
 == Running XTK during development ==
 * Re-build the ''xtk-deps.js'' file in your XTK source tree after introducing new files/classes.
