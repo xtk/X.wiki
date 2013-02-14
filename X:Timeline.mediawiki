@@ -3,6 +3,15 @@ This page shows the past and future milestones of the XTK project. A milestone i
 
 It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] for experiments but official releases should be the way-to-go for productive use.
 
+== Release 10: 2/14/13 ==
+''Release 10'' was cut on the 14th of February 2013.
+==== Features ====
+* change the underlying matrix class to a much faster implementation (factor 10x)
+* introduce X.vector and X.matrix and export all symbols
+* support for .OBJ files (thx to @edwardsp)
+* much faster unzip library (zlib.js) adding only 1 second overhead for unzipping a regular MRI image
+* several bug fixes, testing and documentation improvements
+
 == Release 9: 9/7/12 ==
 ''Release 9'' was cut on the 7th of September 2012.
 ==== Features ====
