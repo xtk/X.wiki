@@ -5,6 +5,7 @@ XTK supports '''a variety of scientific file formats out-of-the-box'''. We think
 * '''.STL''' - Standard Tessellation (ascii and binary) '''* pretty-fast *'''
 * '''.VTK''' - The Visualization Toolkit polydata (ascii only) '''* pretty-fast *'''
 * '''.FSM''', '''.INFLATED''', '''.SMOOTHWM''', '''.SPHERE''', '''.PIAL''', '''.ORIG''' - Freesurfer meshes '''* ultra-fast *'''
+* '''.OBJ''' - Wavefront .obj format
 
 == DICOM/Volume Files ==
 * '''.NRRD''' - Single file DICOM (compressed/uncompressed auto-detection)
