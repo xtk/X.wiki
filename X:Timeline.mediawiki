@@ -9,6 +9,8 @@ It is always possible to use [[X:DevelopersHeadsUp|the bleeding edge of XTK]] fo
 * change the underlying matrix class to a much faster implementation (factor 10x)
 * introduce X.vector and X.matrix and export all symbols
 * support for .OBJ files (thx to @edwardsp)
+* faster and more reliable DICOM parsing
+* touch event support for 2D and 3D interaction
 * much faster unzip library (zlib.js) adding only 1 second overhead for unzipping a regular MRI image
 * several bug fixes, testing and documentation improvements
 
