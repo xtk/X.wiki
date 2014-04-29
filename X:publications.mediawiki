@@ -2,7 +2,7 @@ __NOTOC__
 This page shows a list of publications regarding XTK. 
 
 == Main Publications ==
-* Hähn D, Rannou N, Ahtam B, Grant PE, Pienaar R: '''Neuroimaging in the Browser using the X Toolkit'''. NeuroInformatics, September 2012. [[Abstract|http://www.neuroinformatics2012.org/abstracts/neuroimaging-in-the-browser-using-the-x-toolkit]] and [[Poster|http://f1000.com/posters/browse/summary/1092491]].
+* Hähn D, Rannou N, Ahtam B, Grant PE, Pienaar R: '''Neuroimaging in the Browser using the X Toolkit'''. Front. Neuroinform. Conference Abstract: 5th INCF Congress of Neuroinformatics., 2014. [[Abstract|http://www.frontiersin.org/10.3389/conf.fninf.2014.08.00101/event_abstract]] and [[Poster|http://f1000.com/posters/browse/summary/1092491]].
 * Hähn D, Rannou N, Pienaar R: '''WebGL for Baby Brains: Neuroimaging in the Browser'''. WebGL Camp Orlando, March 2012. [[Video| http://www.youtube.com/watch?v=SQuH-xpdlbc]].
 
 == Related Project Publications (using XTK) ==
