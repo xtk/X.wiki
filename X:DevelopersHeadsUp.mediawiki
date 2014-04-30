@@ -29,7 +29,7 @@ For some help with GIT, check this: http://book.git-scm.com/
 <head>
 <title>XTK TEST WITHOUT COMPILATION</title>
 
-<script type="text/javascript" src="../X/lib/closure-library/closure/goog/base.js"></script>
+<script type="text/javascript" src="../X/lib/google-closure-library/closure/goog/base.js"></script>
 <script type="text/javascript" src="../X/xtk-deps.js"></script>
 
 <script type="text/javascript">
