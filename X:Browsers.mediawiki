@@ -5,6 +5,5 @@ The X Toolkit runs fine on the following browsers:
 * Firefox, Version 4+
 ** pretty fast too
 * Safari, Version 5.1+
-** manual activation of WebGL required: -> Settings -> Advanced -> Show Developer Toolbar -> Enable WebGL
+** manual activation of WebGL required: -> Settings -> Advanced -> Show Developer Toolbar -> Enable WebGL (not required for newer versions)
 * Opera Next, Version 12+
-** beta release available only
