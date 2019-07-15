@@ -5,6 +5,7 @@
 [[X:Interaction]] | [[X:Future]]
 [[X:Timeline]] | [[X:Renderer]]
 [[X:Publications]] | [[X:Style]]
+[[X:CodeOfConduct]] | [[X:CodeOfConduct]]
 
                         
 
